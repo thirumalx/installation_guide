@@ -21,12 +21,16 @@
 
 * Open Project
   * [Open Project](openProject/installation.md)
+  * [Installation on Docker](openProject/install%20using%20docker.md)
+  * [Troubleshoot](openProject/troubleshoot.md)
+
 
 * DEVOPS
   * [DOCKER](docker/docker.md)
   * [Jenkins](jenkin/jenkins.md)
   * [Nginx](Nginx/nginx.md)
   * [Git](git/git.md)
+  * [GitLab](gitlab/gitlab.md)
   * [Maven](maven/upgrade_maven.md)
   * [Let's Encrypt - SSL/TLS](TLS/let's_encrypt.md)
   * [Certbot](TLS/certbot.md)

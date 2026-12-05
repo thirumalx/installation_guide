@@ -44,11 +44,14 @@
 * Open Project
 
   * [Installation and configuration](openProject/installation.md)
+  * [Installation on Docker](openProject/install%20using%20docker.md)
   * [Troubleshoot](openProject/troubleshoot.md)
 
 * VMware ESXi
 
   * [Start VM's automatically during the boot](VMware%20ESXi/Start%20VM's%20automatically%20during%20the%20boot.md)
+
+ * [GitLab](gitlab/gitlab.md)
 
 * Docker
   * [Installation](docker/docker.md)
